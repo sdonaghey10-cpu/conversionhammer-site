@@ -21,8 +21,8 @@ export function createLayout(React, runtime, Link, useLocation, BrandMark) {
  function Footer(){return h('footer',{className:'ed-footer'},h('div',{className:'ed-wrap'},
   h('div',{className:'ed-footer-top'},h('div',{},h(Link,{href:'/',className:'ed-brand'},h(BrandMark,{size:36}),h('span',{},'conversion',h('br',{}),'hammer',h('span',{className:'ed-brand-dot'},'.'))),h('p',{},'Qualified opportunities for service businesses',h('br',{}),'with a sales team in place.')),
    h('div',{className:'ed-footer-links'},h('span',{className:'ed-eyebrow'},'Explore'),link('/services','Services'),link('/results','Results'),link('/about','About'),link('/contact','Contact')),
-   h('div',{className:'ed-footer-links'},h('span',{className:'ed-eyebrow'},'Social'),h('a',{href:'https://www.instagram.com/stephen_donaghey/',target:'_blank',rel:'noopener noreferrer'},'Instagram'),h('a',{href:'https://www.facebook.com/Stephend410',target:'_blank',rel:'noopener noreferrer'},'Facebook'),h('a',{href:'https://www.youtube.com/@donagheystephen',target:'_blank',rel:'noopener noreferrer'},'YouTube'))),
-  h('div',{className:'ed-footer-wordmark','aria-hidden':true},'CONVERSION HAMMER.'),
+   h('div',{className:'ed-footer-links'},h('span',{className:'ed-eyebrow'},'Find us'),h('a',{href:'https://www.instagram.com/stephen_donaghey/',target:'_blank',rel:'noopener noreferrer'},'Instagram'),h('a',{href:'https://www.facebook.com/Stephend410',target:'_blank',rel:'noopener noreferrer'},'Facebook'),h('a',{href:'https://www.youtube.com/@donagheystephen',target:'_blank',rel:'noopener noreferrer'},'YouTube'))),
+  h('div',{className:'ed-footer-wordmark','aria-hidden':true},'MAKE AN IMPACT.'),
   h('div',{className:'ed-footer-bottom'},h('span',{},'© '+new Date().getFullYear()+' Conversion Hammer. Ceramic Scaling LLC.'),h('a',{href:'mailto:stephen@conversionhammer.com'},'stephen@conversionhammer.com'))
  ));}
  return {Navigation,Footer};
